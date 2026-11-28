@@ -1,0 +1,37 @@
+/* Morse: portofoonkaarten met afspeelknop en seinlamp */
+.ms-main { display: grid; gap: 14px; }
+.ms-settings { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: var(--paper); border-radius: var(--radius); padding: 12px 14px; }
+.ms-settings .md-seg { margin-right: 0; }
+.ms-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-weight: 700; }
+.ms-toggle input { width: 22px; height: 22px; accent-color: var(--signal); }
+.ms-sound { margin: -6px 2px 0; color: #cfdccd; }
+
+.ms-card { padding-top: 22px; }
+.ms-radio {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center;
+  background: #22302a; border-radius: 10px; padding: 14px;
+  background-image: radial-gradient(circle, rgba(255,255,255,.08) 1.2px, transparent 1.6px);
+  background-size: 8px 8px;
+}
+.ms-lamp {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #6b5a45, #3a2f24);
+  border: 3px solid #12100c; box-shadow: inset 0 2px 4px rgba(0,0,0,.5);
+}
+.ms-card.lit .ms-lamp {
+  background: radial-gradient(circle at 35% 35%, #fff2c2, #ffb347 45%, #f26b1d);
+  box-shadow: 0 0 18px 4px rgba(255, 170, 60, .75);
+}
+.ms-play { width: 100%; justify-content: center; }
+.ms-play svg { width: 22px; height: 22px; flex: none; }
+.ms-card.playing .ms-play { background: #fff; color: #a83f05; border-color: #fff; }
+.ms-bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
+.ms-bar span { display: block; height: 100%; width: 0; background: var(--signal); }
+
+.ms-alpha ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px 12px; }
+.ms-alpha li { display: flex; align-items: center; gap: 10px; margin: 0; }
+.ms-alpha strong { width: 1.2em; font-family: var(--title); font-weight: 400; font-size: 18px; }
+.ms-alpha span { display: inline-flex; gap: 3px; align-items: center; }
+.ms-alpha i { display: inline-block; height: 7px; background: currentColor; border-radius: 4px; }
+.ms-alpha i.dot { width: 7px; }
+.ms-alpha i.dash { width: 20px; }

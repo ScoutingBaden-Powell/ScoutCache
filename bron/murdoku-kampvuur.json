@@ -1,0 +1,299 @@
+{
+  "code": "6142",
+  "punt": 1,
+  "type": "murdoku",
+  "title": "Het gedoofde kampvuur",
+  "intro": "Zaterdagnacht, 23:47. Het kampvuur is uit en Hopman Henk ligt uitgeteld in het gras. Niemand heeft iets gezien, maar iedereen heeft iets gezegd. Zet iedereen op de juiste plek op het kampterrein en ontmasker wie Henk heeft uitgeschakeld.",
+  "grid": {
+    "rows": [
+      "BBBMMM",
+      "BBVVMM",
+      "SBVVPP",
+      "SSVVPP",
+      "SSKKKP",
+      "SSKKKP"
+    ]
+  },
+  "rooms": {
+    "B": {
+      "name": "Bos",
+      "tint": "#8fbf6f"
+    },
+    "M": {
+      "name": "Materiaalhok",
+      "tint": "#c9a66b"
+    },
+    "V": {
+      "name": "Kampvuurkring",
+      "tint": "#f2a15f"
+    },
+    "P": {
+      "name": "Vlaggenveld",
+      "tint": "#e6cf5c"
+    },
+    "S": {
+      "name": "Slaaptent",
+      "tint": "#8fb3d1"
+    },
+    "K": {
+      "name": "Keukentent",
+      "tint": "#d99a92"
+    }
+  },
+  "objectTypes": {
+    "boom": {
+      "name": "boom",
+      "blocked": true
+    },
+    "rek": {
+      "name": "materiaalrek",
+      "blocked": true
+    },
+    "vuur": {
+      "name": "kampvuur",
+      "blocked": true
+    },
+    "mast": {
+      "name": "vlaggenmast",
+      "blocked": true
+    },
+    "tafel": {
+      "name": "kooktafel",
+      "blocked": true
+    },
+    "bank": {
+      "name": "boomstambank",
+      "blocked": false
+    },
+    "slaapzak": {
+      "name": "slaapzak",
+      "blocked": false
+    },
+    "touw": {
+      "name": "touwrol",
+      "blocked": false
+    },
+    "emmer": {
+      "name": "bluswateremmer",
+      "blocked": false
+    },
+    "jerrycan": {
+      "name": "jerrycan",
+      "blocked": false
+    }
+  },
+  "objects": [
+    {
+      "r": 0,
+      "c": 0,
+      "type": "boom"
+    },
+    {
+      "r": 1,
+      "c": 1,
+      "type": "boom"
+    },
+    {
+      "r": 0,
+      "c": 5,
+      "type": "rek"
+    },
+    {
+      "r": 1,
+      "c": 5,
+      "type": "touw"
+    },
+    {
+      "r": 1,
+      "c": 2,
+      "type": "bank"
+    },
+    {
+      "r": 3,
+      "c": 2,
+      "type": "bank"
+    },
+    {
+      "r": 2,
+      "c": 3,
+      "type": "vuur"
+    },
+    {
+      "r": 2,
+      "c": 5,
+      "type": "mast"
+    },
+    {
+      "r": 3,
+      "c": 0,
+      "type": "slaapzak"
+    },
+    {
+      "r": 5,
+      "c": 1,
+      "type": "slaapzak"
+    },
+    {
+      "r": 4,
+      "c": 3,
+      "type": "tafel"
+    },
+    {
+      "r": 5,
+      "c": 4,
+      "type": "jerrycan"
+    },
+    {
+      "r": 3,
+      "c": 4,
+      "type": "emmer"
+    }
+  ],
+  "people": [
+    {
+      "id": "H",
+      "name": "Henk",
+      "role": "Hopman",
+      "victim": true,
+      "clue": {
+        "text": "Henk lag naast een slaapzak.",
+        "check": [
+          {
+            "t": "next",
+            "obj": "slaapzak"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A",
+      "name": "Aiko",
+      "role": "Akela",
+      "clue": {
+        "text": "Aiko stond in dezelfde kolom als de vlaggenmast.",
+        "check": [
+          {
+            "t": "colobj",
+            "obj": "mast"
+          }
+        ]
+      }
+    },
+    {
+      "id": "K",
+      "name": "Kwame",
+      "role": "Kampkok",
+      "clue": {
+        "text": "Kwame zat naast een boomstambank.",
+        "check": [
+          {
+            "t": "next",
+            "obj": "bank"
+          }
+        ]
+      }
+    },
+    {
+      "id": "M",
+      "name": "Malgosia",
+      "role": "Materiaalmeester",
+      "clue": {
+        "text": "Malgosia stond in dezelfde rij als een boom.",
+        "check": [
+          {
+            "t": "rowobj",
+            "obj": "boom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P",
+      "name": "Pedro",
+      "role": "Pionier",
+      "clue": {
+        "text": "Pedro stond naast het materiaalrek.",
+        "check": [
+          {
+            "t": "next",
+            "obj": "rek"
+          }
+        ]
+      }
+    },
+    {
+      "id": "V",
+      "name": "Valentina",
+      "role": "Verkenner",
+      "clue": {
+        "text": "Valentina stond in dezelfde kolom als de kooktafel.",
+        "check": [
+          {
+            "t": "colobj",
+            "obj": "tafel"
+          }
+        ]
+      }
+    }
+  ],
+  "solution": {
+    "murderer": "K",
+    "positions": {
+      "H": [
+        2,
+        0
+      ],
+      "A": [
+        4,
+        5
+      ],
+      "K": [
+        3,
+        1
+      ],
+      "M": [
+        1,
+        2
+      ],
+      "P": [
+        0,
+        4
+      ],
+      "V": [
+        5,
+        3
+      ]
+    }
+  },
+  "reward": {
+    "title": "Zaak opgelost",
+    "text": "Kampkok Kwame was het! Hij zat met Henk in de slaaptent. Houd dit scherm open: je hebt de plek van Kwame en Henk op het kampterrein nodig voor de volgende opdracht in de geocache-app."
+  },
+  "geocache": {
+    "tekst": "Gebruik het opgeloste kampterrein uit de puzzel \"Het gedoofde kampvuur\". Tel rijen van boven naar beneden en kolommen van links naar rechts.",
+    "opdracht": "N 51° {C}0.{A×B}70′  E 4° {B}8.7{D}{C}′",
+    "letters": [
+      {
+        "letter": "A",
+        "text": "rij van de dader",
+        "uit": "dader.rij"
+      },
+      {
+        "letter": "B",
+        "text": "kolom van de dader",
+        "uit": "dader.kolom"
+      },
+      {
+        "letter": "C",
+        "text": "rij van het slachtoffer",
+        "uit": "slachtoffer.rij"
+      },
+      {
+        "letter": "D",
+        "text": "kolom van het slachtoffer",
+        "uit": "slachtoffer.kolom"
+      }
+    ],
+    "antwoord": "N 51° 30.870′  E 4° 28.713′"
+  }
+}

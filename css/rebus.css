@@ -1,0 +1,50 @@
+/* Rebus: kaarten met plaatjes */
+.rb { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) {
+  .rb { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+}
+.rb-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .rb-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.rb-card {
+  position: relative; background: var(--paper); border-radius: var(--radius);
+  padding: 16px 16px 14px 16px; display: grid; gap: 12px; align-content: space-between;
+}
+.rb-letter {
+  position: absolute; top: -10px; left: -6px;
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--pine); color: var(--rope); border: 3px solid var(--rope);
+  font: 24px/1 var(--title); box-shadow: 0 3px 0 rgba(0,0,0,.25);
+}
+.rb-parts { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 10px; min-height: 120px; padding-top: 6px; }
+.rb-pic { position: relative; display: block; width: 118px; height: 98px; }
+.rb-flip {
+  position: absolute; right: -8px; bottom: -6px;
+  display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--signal); color: #fff; border: 2px solid var(--paper);
+}
+.rb-flip svg { width: 20px; height: 20px; }
+.md-rules .rb-flip { position: static; width: 24px; height: 24px; vertical-align: middle; border: 0; }
+.md-rules .rb-flip svg { width: 16px; height: 16px; }
+.rb-long .rb-pic { width: 84px; height: 70px; }
+.rb-long .rb-parts { gap: 4px 6px; }
+.rb-long .rb-text { font-size: 22px; padding: 6px 9px; }
+.rb-pic svg, .rb-pic img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.rb-op { font: 40px/1 var(--title); color: var(--signal-ink); min-width: 24px; text-align: center; }
+.rb-text, .rb-swap {
+  font: 26px/1 var(--title); letter-spacing: .04em;
+  padding: 8px 12px; border-radius: 8px; background: var(--paper-2);
+}
+.rb-swap { display: inline-flex; gap: 8px; align-items: center; }
+.rb-arrow { color: var(--signal-ink); }
+
+.rb-answer { display: flex; align-items: center; justify-content: flex-end; gap: 10px; font: 22px/1 var(--title); border-top: 1px dashed color-mix(in srgb, var(--ink) 25%, transparent); padding-top: 12px; }
+.rb-answer input {
+  width: 56px; height: 56px; text-align: center; border-radius: 8px;
+  border: 3px solid var(--pine); background: #fff; color: #13261b;
+  font: 30px/1 var(--title);
+}
+:root[data-theme=dark] .rb-answer input { border-color: var(--rope); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .rb-answer input { border-color: var(--rope); } }
+.rb-answer input:disabled { background: color-mix(in srgb, var(--ok) 18%, #fff); border-color: var(--ok); opacity: 1; }
+.rb-check .btn { width: 100%; }

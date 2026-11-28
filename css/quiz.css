@@ -1,0 +1,42 @@
+/* Quiz: vraagkaarten, meerkeuze en lijnen trekken */
+.qz-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.qz-card { padding: 22px 18px 18px; gap: 10px; }
+.qz-card h3 { margin: 0 0 0 30px; font-size: 22px; }
+.qz-intro { margin: 0; color: var(--muted); font-size: 15px; }
+.qz-q { margin: 0; font-weight: 700; font-size: 17px; }
+
+.qz-options { display: grid; gap: 8px; }
+.qz-opt {
+  display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: center;
+  min-height: 48px; padding: 8px 12px; text-align: left; cursor: pointer;
+  border-radius: 10px; border: 2px solid var(--paper-2); background: var(--paper-2);
+}
+.qz-opt:hover { border-color: color-mix(in srgb, var(--signal) 50%, transparent); }
+.qz-opt.on { border-color: var(--signal); background: color-mix(in srgb, var(--signal) 14%, var(--paper)); font-weight: 700; }
+.qz-opt:disabled { cursor: default; }
+.qz-opt:disabled:not(.on) { opacity: .55; }
+.qz-n {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--pine); color: var(--rope); font: 18px/1 var(--title);
+}
+.qz-opt.on .qz-n { background: var(--signal); color: #fff; }
+
+.qz-match { display: grid; grid-template-columns: minmax(0, 1fr) minmax(56px, 1fr) minmax(0, 1fr); align-items: stretch; }
+.qz-col { display: grid; gap: 8px; align-content: start; }
+.qz-colhead { font-size: 14px; color: var(--muted); font-weight: 700; min-height: 20px; }
+.qz-col:last-child .qz-colhead { text-align: right; }
+.qz-node {
+  min-height: 44px; padding: 6px 10px; border-radius: 8px; cursor: pointer; font-weight: 700;
+  border: 2px solid var(--pine); background: var(--paper);
+}
+:root[data-theme=dark] .qz-node { border-color: var(--rope); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .qz-node { border-color: var(--rope); } }
+.qz-node.linked { background: var(--paper-2); }
+.qz-node.sel { background: var(--signal); border-color: var(--signal); color: #fff; }
+.qz-node:disabled { cursor: default; }
+.qz-lines { width: 100%; height: 100%; overflow: visible; }
+.qz-lines line { stroke: var(--signal); stroke-width: 3; stroke-linecap: round; }
+.qz-lines circle { fill: var(--signal); }
+.qz-howto { margin: 0; }
+.qz-number { justify-content: space-between; }
+.qz-number input { width: 72px; }

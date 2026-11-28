@@ -1,0 +1,117 @@
+{
+  "code": "0165",
+  "punt": 2,
+  "type": "rebus",
+  "title": "De beestenboel",
+  "intro": "In het materiaalhok hangen vier vergeelde kaartjes met tekeningen. Elk kaartje verstopt een getal. Kraak alle vier de rebussen en onthoud welk cijfer bij welke letter hoort.",
+  "cards": [
+    {
+      "letter": "B",
+      "parts": [
+        {
+          "pic": "eend"
+        },
+        {
+          "op": "−"
+        },
+        {
+          "text": "d"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "parts": [
+        {
+          "pic": "draak"
+        },
+        {
+          "op": "−"
+        },
+        {
+          "text": "aak"
+        },
+        {
+          "op": "+"
+        },
+        {
+          "pic": "ei",
+          "flip": true
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "parts": [
+        {
+          "pic": "beer"
+        },
+        {
+          "swap": [
+            "be",
+            "vi"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "A",
+      "parts": [
+        {
+          "pic": "vis"
+        },
+        {
+          "swap": [
+            "s",
+            "jf"
+          ]
+        }
+      ]
+    }
+  ],
+  "solution": {
+    "answers": {
+      "A": "5",
+      "B": "1",
+      "C": "4",
+      "D": "3"
+    },
+    "words": {
+      "A": "vijf",
+      "B": "een",
+      "C": "vier",
+      "D": "drie"
+    }
+  },
+  "reward": {
+    "title": "Rebus gekraakt",
+    "text": "Alle vier goed! Houd dit scherm open: je hebt de cijfers bij A, B, C en D nodig voor de volgende opdracht in de geocache-app."
+  },
+  "geocache": {
+    "tekst": "Gebruik de cijfers uit de rebus \"De beestenboel\".",
+    "opdracht": "N {A}1.5{B}07505°  E {C}.408{D}8438°",
+    "letters": [
+      {
+        "letter": "A",
+        "text": "cijfer van rebus A",
+        "uit": "A"
+      },
+      {
+        "letter": "B",
+        "text": "cijfer van rebus B",
+        "uit": "B"
+      },
+      {
+        "letter": "C",
+        "text": "cijfer van rebus C",
+        "uit": "C"
+      },
+      {
+        "letter": "D",
+        "text": "cijfer van rebus D",
+        "uit": "D"
+      }
+    ],
+    "antwoord": "N 51.5107505°  E 4.40838438°"
+  }
+}

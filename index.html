@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SBP Speurtocht</title>
+<meta name="description" content="Digitale puzzels voor de geocache-speurtocht van Scouting Baden-Powell Roosendaal.">
+<link rel="preload" href="fonts/saira-stencil-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/murdoku.css">
+<link rel="stylesheet" href="css/rebus.css">
+<link rel="stylesheet" href="css/morse.css">
+<link rel="stylesheet" href="css/quiz.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2317382a'/%3E%3Cpath d='M16 4l4 12-4 12-4-12z' fill='%23f26b1d'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" data-home>
+    <svg class="compass" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.5 3"/>
+      <path d="M20 5l4.5 15L20 35l-4.5-15z" fill="currentColor" opacity=".35"/>
+      <path d="M20 5l4.5 15h-9z" fill="var(--signal)"/>
+    </svg>
+    <span>SBP Speurtocht</span>
+  </a>
+  <button class="link" type="button" data-show-log hidden>Logboek</button>
+</header>
+
+<main id="app">
+  <!-- Startscherm: het cijferslot -->
+  <section class="view view-lock" data-view="lock">
+    <div class="lock-intro">
+      <h1>Kraak de kist</h1>
+      <p>Op elk punt van de speurtocht vind je een cijfercode. Zet die op het slot en open de puzzel die bij dat punt hoort.</p>
+    </div>
+
+    <form class="kist" id="lockForm" autocomplete="off" novalidate>
+      <div class="lid" aria-hidden="true"><span class="stencil">SPEURKIST</span></div>
+      <div class="body">
+        <div class="plate">
+          <div class="wheels" id="wheels" role="group" aria-label="Cijfercode"></div>
+        </div>
+        <button class="btn btn-open" type="submit" id="openBtn">Open de kist</button>
+        <p class="code-hint" id="codeHint" hidden>Heeft je code minder cijfers? Zet er nullen voor: 42 wordt 0042.</p>
+      </div>
+      <p class="lock-msg" id="lockMsg" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="log" id="log" hidden>
+      <h2>Je logboek</h2>
+      <p class="muted">Puzzels die je op dit toestel hebt geopend. Tik op een puzzel om hem terug te zien.</p>
+      <ul class="log-list" id="logList"></ul>
+    </section>
+  </section>
+
+  <!-- Puzzel -->
+  <section class="view view-puzzle" data-view="puzzle" hidden>
+    <div class="puzzle-head">
+      <button class="link back" type="button" data-home>Terug naar het slot</button>
+      <h1 id="puzzleTitle"></h1>
+      <p class="intro" id="puzzleIntro"></p>
+    </div>
+    <div id="game"></div>
+  </section>
+
+</main>
+
+<footer class="foot">Scouting Baden-Powell Roosendaal</footer>
+
+<noscript><p class="noscript">Deze speurtocht werkt alleen met JavaScript aan.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

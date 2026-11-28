@@ -1,0 +1,152 @@
+{
+  "code": "501",
+  "punt": 4,
+  "type": "quiz",
+  "title": "De grote scoutingquiz",
+  "intro": "Hoe goed ken jij Scouting? Vier vragen, vier letters. Bij elke vraag hoort een cijfer dat je straks nodig hebt.",
+  "questions": [
+    {
+      "letter": "A",
+      "type": "choice",
+      "intro": "Scouting staat voor uitdaging! Scouting biedt leuke en spannende activiteiten waarmee kinderen en jongeren worden uitgedaagd zich persoonlijk te ontwikkelen en vrienden te maken voor het leven. We bieden onze (jeugd-)leden een veilige en leerzame speelomgeving, ongeacht culturele achtergrond, afkomst, gender, geloof, beperking of politieke overtuiging. Scouting draagt graag bij aan een betere wereld, en dat allemaal volgens onze spelvisie SCOUTS.",
+      "text": "Waar staat SCOUTS voor?",
+      "options": [
+        {
+          "n": 1,
+          "text": "Samen, Code, Outdoor, Uitdaging, Teamgevoel, Spel"
+        },
+        {
+          "n": 2,
+          "text": "Scouting, Creatief, Outdoor, Uiting, Teamspel, Samen"
+        },
+        {
+          "n": 3,
+          "text": "Super, Chaos, Overdrijven, Ukelele, Tango, Snottebel"
+        },
+        {
+          "n": 4,
+          "text": "Stoken, Creatief, Overleven, Uitnodigend, Teamwork, Spel"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "type": "choice",
+      "text": "Hoeveel scoutinggroepen zijn er in Nederland?",
+      "options": [
+        {
+          "n": 1,
+          "text": "0-100 groepen"
+        },
+        {
+          "n": 2,
+          "text": "100-500 groepen"
+        },
+        {
+          "n": 3,
+          "text": "500-1.000 groepen"
+        },
+        {
+          "n": 4,
+          "text": "Meer dan 1.000 groepen"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "type": "match",
+      "text": "Verbind de juiste leeftijdsgroep met de juiste speltak. Het aantal kruisingen tussen de lijnen is het antwoord op deze vraag.",
+      "leftLabel": "Leeftijd",
+      "rightLabel": "Speltak",
+      "left": [
+        "5-7",
+        "7-11",
+        "11-15",
+        "15-18",
+        "18-21",
+        "18-99+"
+      ],
+      "right": [
+        "Welpen",
+        "Bevers",
+        "Roverscouts",
+        "Scouts",
+        "Vrijwilligers",
+        "Explorers"
+      ],
+      "answerLabel": "Aantal kruisingen"
+    },
+    {
+      "letter": "D",
+      "type": "choice",
+      "text": "Welke van deze uitspraken is NIET waar?",
+      "options": [
+        {
+          "n": 5,
+          "text": "Scouting Nederland is de grootste jeugd- en jongerenorganisatie van Nederland"
+        },
+        {
+          "n": 6,
+          "text": "Prinses Beatrix is een scout geweest in haar jeugd."
+        },
+        {
+          "n": 7,
+          "text": "Wereldwijd zijn ruim een miljard meiden en jongens lid van Scouting"
+        },
+        {
+          "n": 8,
+          "text": "Scouting heeft 8 activiteitengebieden om voor variatie in het programma te zorgen"
+        }
+      ]
+    }
+  ],
+  "solution": {
+    "answers": {
+      "A": "1",
+      "B": "4",
+      "C": "4",
+      "D": "7"
+    },
+    "match": {
+      "C": {
+        "5-7": "Bevers",
+        "7-11": "Welpen",
+        "11-15": "Scouts",
+        "15-18": "Explorers",
+        "18-21": "Roverscouts",
+        "18-99+": "Vrijwilligers"
+      }
+    }
+  },
+  "reward": {
+    "title": "Quiz geslaagd",
+    "text": "Alle vier goed! Houd dit scherm open: je hebt de antwoorden bij A, B, C en D nodig voor de volgende opdracht in de geocache-app."
+  },
+  "geocache": {
+    "tekst": "Gebruik de antwoorden uit \"De grote scoutingquiz\". Bij meerkeuze telt het nummer van het goede antwoord, bij vraag C het aantal kruisingen.",
+    "opdracht": "N 5{A}.51674{D}5°  E {C}.48532{B}0°",
+    "letters": [
+      {
+        "letter": "A",
+        "text": "antwoord op vraag A (SCOUTS)",
+        "uit": "A"
+      },
+      {
+        "letter": "B",
+        "text": "antwoord op vraag B (aantal groepen)",
+        "uit": "B"
+      },
+      {
+        "letter": "C",
+        "text": "aantal kruisingen bij vraag C",
+        "uit": "C"
+      },
+      {
+        "letter": "D",
+        "text": "antwoord op vraag D (niet waar)",
+        "uit": "D"
+      }
+    ],
+    "antwoord": "N 51.5167475°  E 4.4853240°"
+  }
+}
